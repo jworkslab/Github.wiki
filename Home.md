@@ -1,1 +1,1 @@
-Welcome to the Github wiki!
+How to start your Github!
