@@ -6,6 +6,6 @@
 **2. Install Git**  
 [Git] (https://git-scm.com)
 
-**3. Git Setting**  
+**3. Setting Git**  
 [ref.doc] (https://investechnews.com/2021/06/14/mac-git-setting)  
 [ref.youtube] (https://www.youtube.com/watch?v=lelVripbt2M) #noona
