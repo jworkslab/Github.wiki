@@ -1,13 +1,13 @@
 git config --global user.name "사용자 이름"
 ## Steps for Github
 
-**1. Sign Up Github**  
+### 1. Sign Up Github  
 [Github] (https://github.com)
 
-**2. Install Git**  
+### 2. Install Git  
 [Git] (https://git-scm.com)
 
-**3. Setting Git**  
+### 3. Setting Git  
 > step1 : git 환경설정 변경 (Mac Terminal or Win cmd)  
 * `git config --global user.name "사용자 이름"` #username 변경  
 * `git config --global user.email "사용자 이메일 주소"` #usermail 변경    
