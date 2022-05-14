@@ -1,6 +1,3 @@
-git config --global user.name "사용자 이름"
-## Steps for Github
-
 ### 1. Sign Up Github  
 [Github] (https://github.com)
 
