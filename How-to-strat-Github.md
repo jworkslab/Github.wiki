@@ -22,8 +22,17 @@ git config --global user.name "사용자 이름"
 * `git status` #상태 표시 명령 (추가할 내용 확인)  
 * `git commit -m "first commit"` #히스토리 생성  
 * `git remote add origin https://github.com/**jworkslab/Python**.git` #연결고리 생성  
-* `git remote -v` #연결고리 확인
+* `git remote -v` #연결고리 확인 (선택)
 * `git push origin master` #보내기  
+
+> step4 : 내용 수정  
+(내용 수정시에는 init(초기화) 필요 없음!)  
+* `git add .` #모든 파일 추가 (특정 파일만 추가하길 원하는 경우, `git add 파일이름.확장자`)  
+* `git status` #상태 표시 명령 (추가할 내용 확인)  
+* `git commit -m "second commit"` #히스토리 생성  
+* `git remote add origin https://github.com/**jworkslab/Python**.git` #연결고리 생성  
+* `git push origin master` #보내기  
+
 
 [ref.doc] (https://investechnews.com/2021/06/14/mac-git-setting)  
 [ref.youtube] (https://www.youtube.com/watch?v=lelVripbt2M) #noona
