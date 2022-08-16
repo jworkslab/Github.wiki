@@ -30,6 +30,13 @@
 * `git remote add origin https://github.com/**jworkslab/Python**.git` #연결고리 생성  
 * `git push origin master` #보내기  
 
+> etc : 에러 수정
+* `fatal: Remote origin already exists.`  
+: 기존에 연결되어 있는 레파지토리가 다시 새로운 레파지토리에 소스코드를 올리려고 하면 발생되는 에러  
+[해결]  
+1. `git remote remove origin` #기존에 연결되어 있는 원격저장소 연결 끊기  
+2. `git remote add origin https://github.com/**jworkslab/Python**.git` #연결고리 생성  
+
 
 [ref.doc] (https://investechnews.com/2021/06/14/mac-git-setting)  
 [ref.youtube] (https://www.youtube.com/watch?v=lelVripbt2M) #noona
